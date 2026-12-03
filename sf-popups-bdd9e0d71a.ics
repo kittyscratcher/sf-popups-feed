@@ -6,4 +6,76 @@ METHOD:PUBLISH
 X-WR-CALNAME:SF Popups
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:b83c850aa29146f4@sf-popups
+DTSTAMP:20261203T170543Z
+DTSTART:20261205T020000Z
+DTEND:20261205T040000Z
+SUMMARY:Baharak Khaleghi: Don't Look at Me
+DESCRIPTION:Brand activation at James Flood Building.\nType: Brand activati
+ on\nAccess: Access unknown\nHosts: MASS Arts\, Gage Olesen\, Nicole Klau I
+ barra\, Apollo Commons\, Devinder Sodhi (LLL)\, Judy Zhou\nScore: 8.0/10\n
+ https://luma.com/5d6ysyxi
+URL:https://luma.com/5d6ysyxi
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:James Flood Building\, San Francisco\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:caa5f81f9230ae51@sf-popups
+DTSTAMP:20261203T170543Z
+DTSTART:20261205T170000Z
+DTEND:20261206T000000Z
+SUMMARY:Zip x SŌHN | Fuel your flow pop-up
+DESCRIPTION:Brand activation at SOHN.\nType: Brand activation\nAccess: Open
+ \nHosts: Zip Events\, Aleene Webber\, Cathy Kwon\nScore: 8.5/10\nhttps://l
+ uma.com/7j43kr3g
+URL:https://luma.com/7j43kr3g
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:SOHN\, San Francisco\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:3bd5d9fb2345e9d2@sf-popups
+DTSTAMP:20261203T170543Z
+DTSTART:20261205T180000Z
+DTEND:20261206T000000Z
+SUMMARY:MIGAMDO X NULEEP: Experience refined Korean aesthetics | Pop-up & W
+ orkshop
+DESCRIPTION:Brand activation at San Francisco\, CA.\nType: Brand activation
+ \nAccess: Open\nHosts: MIGAMDO\, Yousun\, Grace Park\, Aaron Sagong\nScore
+ : 8.5/10\nhttps://luma.com/a6qg9ooo
+URL:https://luma.com/a6qg9ooo
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:San Francisco\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:c8213da098f643f9@sf-popups
+DTSTAMP:20261203T170543Z
+DTSTART:20261205T190000Z
+DTEND:20261205T220000Z
+SUMMARY:creative technologist holiday market
+DESCRIPTION:Brand activation at tiat.\nType: Brand activation\nAccess: Acce
+ ss unknown\nHosts: tiat (the intersection of art & technology)\, ash\nScor
+ e: 8.0/10\nhttps://luma.com/tiatholiday
+URL:https://luma.com/tiatholiday
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:tiat\, San Francisco\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:b6b66781f26b478c@sf-popups
+DTSTAMP:20261203T170543Z
+DTSTART:20261206T010000Z
+DTEND:20261206T070000Z
+SUMMARY:Fug Studio Presents: Splanc Launch Party + Studio Fundraiser
+DESCRIPTION:Brand activation at 1745 Yosemite Ave.\nType: Brand activation\
+ nAccess: Access unknown\nHosts: FugStudio\, Kevin Balke\nScore: 8.0/10\nht
+ tps://luma.com/3qke9mih
+URL:https://luma.com/3qke9mih
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:1745 Yosemite Ave\, San Francisco\, California
+END:VEVENT
 END:VCALENDAR
