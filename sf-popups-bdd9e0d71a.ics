@@ -7,8 +7,23 @@ X-WR-CALNAME:SF Popups
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:d1c245668eb2edd2@sf-popups
+DTSTAMP:20261204T222328Z
+DTSTART:20261204T223000Z
+DTEND:20261205T000000Z
+SUMMARY:Children and AI: Connecting developmental neuroscience to design an
+ d governance
+DESCRIPTION:Brand activation at Gates Computer Science.\nType: Brand activa
+ tion\nAccess: Access unknown\nHosts: AI and Human Purpose Initiative\, Uts
+ av Gupta\, Chloe Socha\nScore: 7.0/10\nhttps://luma.com/ab1s2u9z
+URL:https://luma.com/ab1s2u9z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Gates Computer Science\, Stanford\, California
+END:VEVENT
+BEGIN:VEVENT
 UID:b83c850aa29146f4@sf-popups
-DTSTAMP:20261203T170543Z
+DTSTAMP:20261204T222328Z
 DTSTART:20261205T020000Z
 DTEND:20261205T040000Z
 SUMMARY:Baharak Khaleghi: Don't Look at Me
@@ -23,7 +38,7 @@ LOCATION:James Flood Building\, San Francisco\, California
 END:VEVENT
 BEGIN:VEVENT
 UID:caa5f81f9230ae51@sf-popups
-DTSTAMP:20261203T170543Z
+DTSTAMP:20261204T222328Z
 DTSTART:20261205T170000Z
 DTEND:20261206T000000Z
 SUMMARY:Zip x SŌHN | Fuel your flow pop-up
@@ -37,14 +52,14 @@ LOCATION:SOHN\, San Francisco\, California
 END:VEVENT
 BEGIN:VEVENT
 UID:3bd5d9fb2345e9d2@sf-popups
-DTSTAMP:20261203T170543Z
+DTSTAMP:20261204T222328Z
 DTSTART:20261205T180000Z
 DTEND:20261206T000000Z
 SUMMARY:MIGAMDO X NULEEP: Experience refined Korean aesthetics | Pop-up & W
  orkshop
 DESCRIPTION:Brand activation at San Francisco\, CA.\nType: Brand activation
- \nAccess: Open\nHosts: MIGAMDO\, Yousun\, Grace Park\, Aaron Sagong\nScore
- : 8.5/10\nhttps://luma.com/a6qg9ooo
+ \nAccess: Open\nHosts: MIGAMDO\, Yousun\, Grace Park\, Aaron Sagong\, Nule
+ ep\nScore: 8.5/10\nhttps://luma.com/a6qg9ooo
 URL:https://luma.com/a6qg9ooo
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -52,7 +67,7 @@ LOCATION:San Francisco\, California
 END:VEVENT
 BEGIN:VEVENT
 UID:c8213da098f643f9@sf-popups
-DTSTAMP:20261203T170543Z
+DTSTAMP:20261204T222328Z
 DTSTART:20261205T190000Z
 DTEND:20261205T220000Z
 SUMMARY:creative technologist holiday market
@@ -66,7 +81,7 @@ LOCATION:tiat\, San Francisco\, California
 END:VEVENT
 BEGIN:VEVENT
 UID:b6b66781f26b478c@sf-popups
-DTSTAMP:20261203T170543Z
+DTSTAMP:20261204T222328Z
 DTSTART:20261206T010000Z
 DTEND:20261206T070000Z
 SUMMARY:Fug Studio Presents: Splanc Launch Party + Studio Fundraiser
