@@ -7,17 +7,31 @@ X-WR-CALNAME:SF Popups
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:b6b66781f26b478c@sf-popups
-DTSTAMP:20261205T221249Z
-DTSTART:20261206T010000Z
-DTEND:20261206T070000Z
-SUMMARY:Fug Studio Presents: Splanc Launch Party + Studio Fundraiser
-DESCRIPTION:Brand activation at 1745 Yosemite Ave.\nType: Brand activation\
- nAccess: Access unknown\nHosts: FugStudio\, Kevin Balke\nScore: 8.0/10\nht
- tps://luma.com/3qke9mih
-URL:https://luma.com/3qke9mih
+UID:0742451ecb732717@sf-popups
+DTSTAMP:20261206T221706Z
+DTSTART:20261209T020000Z
+DTEND:20261209T050000Z
+SUMMARY:[Approval] LangChain Presents: Engineering Persistent Agents
+DESCRIPTION:Print / zine at Exploratorium.\nType: Print / zine\nAccess: App
+ roval needed\nHosts: LangChain Events\, Candy Moreno-Garcia\nScore: 7.5/10
+ \nhttps://luma.com/213ppkvj
+URL:https://luma.com/213ppkvj
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-LOCATION:1745 Yosemite Ave\, San Francisco\, California
+LOCATION:Exploratorium\, San Francisco\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:f8af716e1fde070e@sf-popups
+DTSTAMP:20261206T221706Z
+DTSTART:20261209T030000Z
+DTEND:20261209T050000Z
+SUMMARY:Tau Ceti and Formal Commons – Kim Morrison at the SF Lean Meetup
+DESCRIPTION:Print / zine at Mox.\nType: Print / zine\nAccess: Access unknow
+ n\nHosts: SF Lean Meetup\, Adi Baradwaj\, Alok Singh\nScore: 9.0/10\nhttps
+ ://luma.com/80dyt63h
+URL:https://luma.com/80dyt63h
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Mox\, San Francisco\, California
 END:VEVENT
 END:VCALENDAR
