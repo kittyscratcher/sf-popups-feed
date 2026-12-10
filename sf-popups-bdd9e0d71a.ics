@@ -7,47 +7,46 @@ X-WR-CALNAME:SF Popups
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:0742451ecb732717@sf-popups
-DTSTAMP:20261209T011332Z
-DTSTART:20261209T020000Z
-DTEND:20261209T050000Z
-SUMMARY:[Approval] LangChain Presents: Engineering Persistent Agents
-DESCRIPTION:Print / zine at Exploratorium.\nType: Print / zine\nAccess: App
- roval needed\nHosts: LangChain Events\, Candy Moreno-Garcia\nScore: 7.5/10
- \nhttps://luma.com/213ppkvj
-URL:https://luma.com/213ppkvj
+UID:9ad57cddf6d092f2@sf-popups
+DTSTAMP:20261210T053410Z
+DTSTART:20261211T020000Z
+DTEND:20261211T040000Z
+SUMMARY:[Approval] Artificially Curious
+DESCRIPTION:Brand activation at 488 Bryant St.\nType: Brand activation\nAcc
+ ess: Approval needed\nHosts: Vizcom\, NewDealDesign\nScore: 6.5/10\nhttps:
+ //luma.com/stw3suil
+URL:https://luma.com/stw3suil
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-LOCATION:Exploratorium\, San Francisco\, California
+LOCATION:488 Bryant St\, San Francisco\, California
 END:VEVENT
 BEGIN:VEVENT
-UID:f8af716e1fde070e@sf-popups
-DTSTAMP:20261209T011332Z
-DTSTART:20261209T030000Z
-DTEND:20261209T050000Z
-SUMMARY:Tau Ceti and Formal Commons – Kim Morrison at the SF Lean Meetup
-DESCRIPTION:Print / zine at Mox.\nType: Print / zine\nAccess: Access unknow
- n\nHosts: SF Lean Meetup\, Adi Baradwaj\, Alok Singh\nScore: 9.0/10\nhttps
- ://luma.com/80dyt63h
-URL:https://luma.com/80dyt63h
+UID:7900bf44afcd270f@sf-popups
+DTSTAMP:20261210T053410Z
+DTSTART:20261211T023000Z
+DTEND:20261211T050000Z
+SUMMARY:[Approval] SF Film Club: VFX & Score (#7)
+DESCRIPTION:Brand activation at 2325 3rd St suite 429.\nType: Brand activat
+ ion\nAccess: Approval needed\nHosts: SF Film Club\, Benyam Ephrem\, Jason 
+ Carman\, Maxie Harrington\nScore: 6.5/10\nhttps://luma.com/2xv9khur
+URL:https://luma.com/2xv9khur
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-LOCATION:Mox\, San Francisco\, California
+LOCATION:2325 3rd St suite 429\, San Francisco\, California
 END:VEVENT
 BEGIN:VEVENT
-UID:dfe09f0f95b1636b@sf-popups
-DTSTAMP:20261209T011332Z
-DTSTART:20261210T020000Z
-DTEND:20261210T053000Z
-SUMMARY:Codex Community Hack Night — Video Generation Jam
-DESCRIPTION:Brand activation at San Francisco\, CA.\nType: Brand activation
- \nAccess: Access unknown\nHosts: [SF] HackerSquad\, Cathy\, Adam Chan\, Ha
- ckerSquad\, Rhiannon Payne\, Pollo Community\, Amplitude Community\, Rebec
- ca Galdos\nScore: 8.0/10\nhttps://luma.com/video-generation-jam-with-codex
- -1
-URL:https://luma.com/video-generation-jam-with-codex-1
+UID:a8b69578f0149718@sf-popups
+DTSTAMP:20261210T053410Z
+DTSTART:20261212T000000Z
+DTEND:20261212T030000Z
+SUMMARY:Berkeley Master of Design 2026 Graduate Exhibition
+DESCRIPTION:Brand activation at Jacobs Institute for Design Innovation.\nTy
+ pe: Brand activation\nAccess: Open\nHosts: Berkeley Master of Design (MDes
+ )\, Berkeley MDes\, Jacobs Institute for Design Innovation\nScore: 8.5/10\
+ nhttps://luma.com/jcpuc3tp
+URL:https://luma.com/jcpuc3tp
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-LOCATION:San Francisco\, California
+LOCATION:Jacobs Institute for Design Innovation\, Berkeley\, California
 END:VEVENT
 END:VCALENDAR
