@@ -7,23 +7,22 @@ X-WR-CALNAME:SF Popups
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:a8b69578f0149718@sf-popups
-DTSTAMP:20261211T073034Z
-DTSTART:20261212T000000Z
-DTEND:20261212T030000Z
-SUMMARY:Berkeley Master of Design 2026 Graduate Exhibition
-DESCRIPTION:Brand activation at Jacobs Institute for Design Innovation.\nTy
- pe: Brand activation\nAccess: Open\nHosts: Berkeley Master of Design (MDes
- )\, Berkeley MDes\, Jacobs Institute for Design Innovation\nScore: 8.5/10\
- nhttps://luma.com/jcpuc3tp
-URL:https://luma.com/jcpuc3tp
+UID:43e1351db34106bf@sf-popups
+DTSTAMP:20261212T072853Z
+DTSTART:20261212T200000Z
+DTEND:20261213T010000Z
+SUMMARY:Root Division’s Artist Fair 2026
+DESCRIPTION:Brand activation at Root Division.\nType: Brand activation\nAcc
+ ess: Access unknown\nHosts: Root Division Events\, Root Division\nScore: 9
+ .0/10\nhttps://luma.com/bawjq5d1
+URL:https://luma.com/bawjq5d1
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-LOCATION:Jacobs Institute for Design Innovation\, Berkeley\, California
+LOCATION:Root Division\, San Francisco\, California
 END:VEVENT
 BEGIN:VEVENT
 UID:a8513d7eb8f1b82b@sf-popups
-DTSTAMP:20261211T073034Z
+DTSTAMP:20261212T072853Z
 DTSTART:20261212T220000Z
 DTEND:20261213T020000Z
 SUMMARY:[Approval] Silent Reading at Imbue: Christmas Book Swap + Cookie Ex
@@ -39,7 +38,7 @@ LOCATION:San Francisco\, California
 END:VEVENT
 BEGIN:VEVENT
 UID:4a6d5c4fbe40fa50@sf-popups
-DTSTAMP:20261211T073034Z
+DTSTAMP:20261212T072853Z
 DTSTART:20261213T030000Z
 DTEND:20261213T060000Z
 SUMMARY:[Approval] FemmeFields Holiday Party
@@ -53,7 +52,7 @@ LOCATION:The Bank at Amador\, San Francisco\, California
 END:VEVENT
 BEGIN:VEVENT
 UID:38d5d64a4e474558@sf-popups
-DTSTAMP:20261211T073034Z
+DTSTAMP:20261212T072853Z
 DTSTART:20261213T200000Z
 DTEND:20261213T213000Z
 SUMMARY:Artist Talk: Mario Klingemann & Simon Hudson
