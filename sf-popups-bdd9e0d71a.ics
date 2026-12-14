@@ -6,31 +6,4 @@ METHOD:PUBLISH
 X-WR-CALNAME:SF Popups
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
-BEGIN:VEVENT
-UID:4a6d5c4fbe40fa50@sf-popups
-DTSTAMP:20261213T055150Z
-DTSTART:20261213T030000Z
-DTEND:20261213T060000Z
-SUMMARY:[Approval] FemmeFields Holiday Party
-DESCRIPTION:Brand activation at The Bank at Amador.\nType: Brand activation
- \nAccess: Approval needed\nHosts: Sydney Rincón & Jasmine Navarro\nScore:
-  6.5/10\nhttps://luma.com/s76ft4sr
-URL:https://luma.com/s76ft4sr
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-LOCATION:The Bank at Amador\, San Francisco\, California
-END:VEVENT
-BEGIN:VEVENT
-UID:38d5d64a4e474558@sf-popups
-DTSTAMP:20261213T055150Z
-DTSTART:20261213T200000Z
-DTEND:20261213T213000Z
-SUMMARY:Artist Talk: Mario Klingemann & Simon Hudson
-DESCRIPTION:Brand activation at NODE.\nType: Brand activation\nAccess: Open
- \nHosts: NODE\nScore: 8.5/10\nhttps://luma.com/node-Botto
-URL:https://luma.com/node-Botto
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-LOCATION:NODE\, Palo Alto\, California
-END:VEVENT
 END:VCALENDAR
