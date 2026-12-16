@@ -6,4 +6,33 @@ METHOD:PUBLISH
 X-WR-CALNAME:SF Popups
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:20a58856eab63a5f@sf-popups
+DTSTAMP:20261216T223153Z
+DTSTART:20261219T000000Z
+DTEND:20261219T030000Z
+SUMMARY:Live Figure Model Drawing
+DESCRIPTION:Brand activation at San Francisco\, CA.\nType: Brand activation
+ \nAccess: Access unknown\nHosts: Interact Studio\, Olivia\, Maran Nelson\n
+ Score: 8.0/10\nhttps://luma.com/okbrt66r
+URL:https://luma.com/okbrt66r
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:San Francisco\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:b971e2bf04d87bc8@sf-popups
+DTSTAMP:20261216T223153Z
+DTSTART:20261219T200000Z
+DTEND:20261220T000000Z
+SUMMARY:[Approval] REMEMBER WHO YOU ARE: A portrait event by Cousin Studio 
+ x Arrived Creative Collective
+DESCRIPTION:Brand activation at 301 8th St.\nType: Brand activation\nAccess
+ : Approval needed\nHosts: Cousin Studio\nScore: 6.5/10\nhttps://luma.com/z
+ iaqv65q
+URL:https://luma.com/ziaqv65q
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:301 8th St\, San Francisco\, California
+END:VEVENT
 END:VCALENDAR
