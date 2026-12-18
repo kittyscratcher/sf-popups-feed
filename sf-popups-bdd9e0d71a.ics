@@ -7,22 +7,8 @@ X-WR-CALNAME:SF Popups
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:3f91498d53d45b53@sf-popups
-DTSTAMP:20261217T193555Z
-DTSTART:20261218T020000Z
-DTEND:20261218T050000Z
-SUMMARY:Sonic Histories Launch Party
-DESCRIPTION:Print / zine at Oakland Asian Cultural Center.\nType: Print / z
- ine\nAccess: Access unknown\nHosts: Cut Fruit Collective\nScore: 10.0/10\n
- https://luma.com/68hd89du
-URL:https://luma.com/68hd89du
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-LOCATION:Oakland Asian Cultural Center\, Oakland\, California
-END:VEVENT
-BEGIN:VEVENT
 UID:b971e2bf04d87bc8@sf-popups
-DTSTAMP:20261217T193555Z
+DTSTAMP:20261218T193506Z
 DTSTART:20261219T200000Z
 DTEND:20261220T000000Z
 SUMMARY:[Approval] REMEMBER WHO YOU ARE: A portrait event by Cousin Studio 
@@ -34,5 +20,33 @@ URL:https://luma.com/ziaqv65q
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:301 8th St\, San Francisco\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:48079dc8538aace7@sf-popups
+DTSTAMP:20261218T193506Z
+DTSTART:20261220T010000Z
+DTEND:20261220T050000Z
+SUMMARY:🎄 Now Place Christmas Party - RISO Mini Mart & Community night 
+ 此间圣诞派对
+DESCRIPTION:Print / zine at Now Place 此间.\nType: Print / zine\nAccess: 
+ Access unknown\nHosts: Now place 此间 events\, Now place 此間\nScore: 
+ 10.0/10\nhttps://luma.com/nowplace-iwwh
+URL:https://luma.com/nowplace-iwwh
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Now Place 此间\, San Francisco\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:4a52e041a35d3df4@sf-popups
+DTSTAMP:20261218T193506Z
+DTSTART:20261220T190000Z
+DTEND:20261221T000000Z
+SUMMARY:Maum Market SF
+DESCRIPTION:Brand activation at Ferry Building.\nType: Brand activation\nAc
+ cess: Open\nHosts: Maum Market\nScore: 8.5/10\nhttps://luma.com/1w0kw4eo
+URL:https://luma.com/1w0kw4eo
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Ferry Building\, San Francisco\, California
 END:VEVENT
 END:VCALENDAR
