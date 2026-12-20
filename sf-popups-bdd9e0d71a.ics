@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:4a52e041a35d3df4@sf-popups
-DTSTAMP:20261220T190858Z
+DTSTAMP:20261220T202108Z
 DTSTART:20261220T190000Z
 DTEND:20261221T000000Z
 SUMMARY:Maum Market SF
@@ -18,5 +18,20 @@ URL:https://luma.com/1w0kw4eo
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 LOCATION:Ferry Building\, San Francisco\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:0b7c4042841d4cd9@sf-popups
+DTSTAMP:20261220T202108Z
+DTSTART:20270109T010000Z
+DTEND:20270109T040000Z
+SUMMARY:[Approval] In the Mix
+DESCRIPTION:Brand activation at The Faight Collective.\nType: Brand activat
+ ion\nAccess: Approval needed\nHosts: Anchor Events\, Hammad Manjra\, Hamee
+ d Shaik\, Ishita Ahuja\, Jibran Hamady\nScore: 6.5/10\nhttps://luma.com/IN
+ THEMIX
+URL:https://luma.com/INTHEMIX
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:The Faight Collective\, San Francisco\, California
 END:VEVENT
 END:VCALENDAR
