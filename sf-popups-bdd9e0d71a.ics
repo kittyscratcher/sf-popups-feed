@@ -7,23 +7,8 @@ X-WR-CALNAME:SF Popups
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:48079dc8538aace7@sf-popups
-DTSTAMP:20261219T190131Z
-DTSTART:20261220T010000Z
-DTEND:20261220T050000Z
-SUMMARY:🎄 Now Place Christmas Party - RISO Mini Mart & Community night 
- 此间圣诞派对
-DESCRIPTION:Print / zine at Now Place 此间.\nType: Print / zine\nAccess: 
- Access unknown\nHosts: Now place 此间 events\, Now place 此間\nScore: 
- 10.0/10\nhttps://luma.com/nowplace-iwwh
-URL:https://luma.com/nowplace-iwwh
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-LOCATION:Now Place 此间\, San Francisco\, California
-END:VEVENT
-BEGIN:VEVENT
 UID:4a52e041a35d3df4@sf-popups
-DTSTAMP:20261219T190131Z
+DTSTAMP:20261220T190858Z
 DTSTART:20261220T190000Z
 DTEND:20261221T000000Z
 SUMMARY:Maum Market SF
