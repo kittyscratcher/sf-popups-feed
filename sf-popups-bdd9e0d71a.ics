@@ -7,8 +7,23 @@ X-WR-CALNAME:SF Popups
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:6c098a864210d07c@sf-popups
+DTSTAMP:20261226T191915Z
+DTSTART:20261229T010000Z
+DTEND:20261229T030000Z
+SUMMARY:handcrafting your video game: from physical art to digital worlds
+DESCRIPTION:Brand activation at 921 Washington St.\nType: Brand activation\
+ nAccess: Open\nHosts: the MADE (museum of art and digital entertainment)\,
+  Isabelle Smith\, Rachel Heleva\nScore: 8.5/10\nhttps://luma.com/themade-7
+ dc9
+URL:https://luma.com/themade-7dc9
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:921 Washington St\, Oakland\, California
+END:VEVENT
+BEGIN:VEVENT
 UID:0b7c4042841d4cd9@sf-popups
-DTSTAMP:20261225T202703Z
+DTSTAMP:20261226T191915Z
 DTSTART:20270109T010000Z
 DTEND:20270109T040000Z
 SUMMARY:[Approval] In the Mix
